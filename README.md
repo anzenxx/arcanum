@@ -8,7 +8,9 @@
 ![Claude](https://img.shields.io/badge/Claude-Sonnet%204-cc785c?logo=anthropic&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
-![alt text](/arcanum/blob/main/Arcanum_icon.png)
+<p align="center">
+  <img src="Arcanum_icon.png" width="300">
+</p>
 
 ## Возможности
 
