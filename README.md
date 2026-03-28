@@ -8,6 +8,8 @@
 ![Claude](https://img.shields.io/badge/Claude-Sonnet%204-cc785c?logo=anthropic&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
+![alt text](/arcanum/blob/main/Arcanum_icon.png)
+
 ## Возможности
 
 - **Перевод одной кнопкой** — загрузи `.txt` или `.docx`, нажми «Перевести»
